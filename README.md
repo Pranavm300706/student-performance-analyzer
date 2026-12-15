@@ -17,8 +17,11 @@ A Python capstone project that cleans and analyzes student marks data
 - 49 of 500 students are at risk (average < 40 or attendance < 65%)
 
 ## How to run
-pip install -r requirements.txt
+
+```
+python -m pip install -r requirements.txt
 python main.py
+```
 
 ## Files
 - `main.py` runs the full analysis and dashboard
