@@ -1,0 +1,22 @@
+{
+    "total_students": 500,
+    "pass_count": 492,
+    "fail_count": 8,
+    "overall_average": 60.19,
+    "best_department": "Mechanical",
+    "department_averages": {
+        "CS": 59.44,
+        "Commerce": 59.19,
+        "ECE": 61.61,
+        "IT": 59.37,
+        "Mechanical": 61.83
+    },
+    "grade_counts": {
+        "C": 259,
+        "B": 132,
+        "D": 69,
+        "A": 30,
+        "F": 8,
+        "A+": 2
+    }
+}
